@@ -6,9 +6,9 @@ In this group project, a Niryo robotic arm plays tic-tac-toe against a human. Th
 | --- | --- |
 | [`game_logic.ipynb`](game_logic.ipynb) | Game rules and move selection |
 | [`color_detection.ipynb`](color_detection.ipynb) | Detecting colored pieces on the board |
-| [`movement.ipynb`](movement.ipynb), [`motion.py`](motion.py) | Arm movement and piece placement |
-| [`recorded_positions.py`](recorded_positions.py), [`postions_played.py`](postions_played.py) | Recorded board positions and move tracking |
-| [`sounds.py`](sounds.py), [`voice/`](voice/) | Audio feedback during play |
+| [`movement.ipynb`](movement.ipynb), [`scripts/motion.py`](scripts/motion.py) | Arm movement and piece placement |
+| [`scripts/recorded_positions.py`](scripts/recorded_positions.py), [`scripts/postions_played.py`](scripts/postions_played.py) | Recorded board positions and move tracking |
+| [`scripts/sounds.py`](scripts/sounds.py), [`voice/`](voice/) | Audio feedback during play |
 
 The recorded coordinates are specific to the original hardware setup. The notebooks and source files can be reviewed directly on GitHub.
 
